@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Résumé — Jainam H. Maru</title>
+<meta name="description" content="Résumé of Jainam H. Maru (Dev9269), cybersecurity engineer and developer of Duskwave and EduOS." />
+<meta name="theme-color" content="#141414" />
+<link rel="icon" type="image/svg+xml" href="./JM_Logo.svg" />
+<link rel="canonical" href="https://dev9269.github.io/portfolio/resume.html" />
+<style>
+  :root {
+    --bg: #141414;
+    --panel: #1b1b1b;
+    --line: #2c2c2c;
+    --text: #ededed;
+    --muted: #9a9a9a;
+    --accent: #e4282d;
+    --serif: "Playfair Display", Georgia, "Times New Roman", serif;
+    --sans: "Montserrat", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--text); text-decoration: none; border-bottom: 1px solid #3a3a3a; }
+  a:hover { color: var(--accent); border-color: var(--accent); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 28px 72px; }
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 0; border-bottom: 1px solid var(--line);
+  }
+  .monogram {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 38px; height: 38px; border: 1px solid var(--accent);
+    color: var(--accent); font-weight: 700; letter-spacing: .08em; font-size: 13px;
+  }
+  .topbar nav { display: flex; gap: 22px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+  .topbar nav a { border: 0; color: var(--muted); }
+  .topbar nav a:hover { color: var(--accent); }
+  header.hero { padding: 54px 0 40px; border-bottom: 1px solid var(--line); }
+  .eyebrow {
+    color: var(--accent); font-size: 11px; font-weight: 600;
+    letter-spacing: .22em; text-transform: uppercase; margin: 0 0 14px;
+  }
+  h1 {
+    font-family: var(--serif); font-weight: 500; font-size: clamp(38px, 7vw, 58px);
+    line-height: 1.02; letter-spacing: -.02em; margin: 0 0 14px;
+  }
+  .role { font-size: 16px; color: #cfcfcf; margin: 0 0 22px; max-width: 620px; }
+  .contact { display: flex; flex-wrap: wrap; gap: 10px 26px; font-size: 13px; color: var(--muted); }
+  .contact a { color: var(--text); border: 0; }
+  .contact a:hover { color: var(--accent); }
+  section { padding: 38px 0 6px; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  h2 {
+    font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--accent); margin: 0 0 22px;
+  }
+  .lede { max-width: 680px; color: #d6d6d6; margin: 0 0 8px; }
+  .edu { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; }
+  .edu strong { display: block; font-size: 16px; font-weight: 600; }
+  .edu span { color: var(--muted); font-size: 13px; }
+  .edu .when { color: var(--muted); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; padding-top: 3px; }
+  .item { padding: 0 0 18px; margin: 0 0 18px; border-bottom: 1px dashed #262626; }
+  .item:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+  .item-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 5px; }
+  .item-head strong { font-size: 15px; font-weight: 600; }
+  .item-head span { color: var(--muted); font-size: 11.5px; letter-spacing: .04em; }
+  .item p { margin: 0; color: #bdbdbd; font-size: 13.5px; max-width: 720px; }
+  .item p b { color: #e3e3e3; font-weight: 600; }
+  .skills { display: grid; grid-template-columns: 132px 1fr; gap: 12px 20px; font-size: 13.5px; }
+  .skills dt { color: var(--muted); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; padding-top: 4px; }
+  .skills dd { margin: 0; color: #d2d2d2; }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; }
+  .chip { border: 1px solid #313131; background: var(--panel); color: #d6d6d6; padding: 3px 10px; font-size: 12px; }
+  footer { padding: 34px 0 0; color: #777; font-size: 12px; display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+  footer a { color: #9a9a9a; border: 0; }
+  footer a:hover { color: var(--accent); }
+  .note { color: var(--muted); font-size: 12.5px; margin-top: 10px; }
+  @media (max-width: 560px) {
+    .wrap { padding: 0 20px 56px; }
+    .skills { grid-template-columns: 1fr; gap: 4px; }
+    .skills dt { padding-top: 10px; }
+    .topbar nav { gap: 14px; }
+  }
+  @media print {
+    :root { --bg: #fff; --text: #111; --muted: #555; --line: #ddd; --panel: #fafafa; }
+    body { background: #fff; color: #111; font-size: 11pt; }
+    .topbar nav, .note { display: none; }
+    .wrap { max-width: none; padding: 0; }
+    a { color: #111; border: 0; }
+    section { border-color: #ddd; padding: 18px 0 4px; page-break-inside: avoid; }
+    header.hero { padding-top: 8px; }
+    h1 { font-size: 34pt; }
+    .item, .chip { break-inside: avoid; }
+    .chip { background: #fff; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <a class="monogram" href="./" aria-label="Back to portfolio">JM</a>
+    <nav>
+      <a href="./">Portfolio</a>
+      <a href="./#projects">Projects</a>
+      <a href="https://github.com/Dev9269" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+
+  <header class="hero">
+    <p class="eyebrow">Résumé · 2026</p>
+    <h1>Jainam H. Maru</h1>
+    <p class="role">Cybersecurity engineer and software developer. I build secure systems and cross-platform software — from a four-platform music player to an operating system for secure education.</p>
+    <div class="contact">
+      <span>Ahmedabad, India</span>
+      <a href="mailto:Jainammaru567000@gmail.com">Jainammaru567000@gmail.com</a>
+      <a href="https://github.com/Dev9269" target="_blank" rel="noopener">github.com/Dev9269</a>
+      <a href="https://www.linkedin.com/in/jainam-h-maru" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p class="lede">B.Tech Cybersecurity student at Parul University. I work across security engineering and product development: threat detection and deception, zero-trust architecture, and native applications shipped to real users. Comfortable owning a project from architecture through packaging and release.</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="edu">
+      <div>
+        <strong>B.Tech, Cybersecurity</strong>
+        <span>Parul University · Vadodara, Gujarat</span>
+      </div>
+      <div class="when">Current</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Selected Projects</h2>
+
+    <div class="item">
+      <div class="item-head">
+        <strong><a href="https://github.com/Dev9269/duskwave" target="_blank" rel="noopener">Duskwave</a></strong>
+        <span>Kotlin · Compose Multiplatform · Media3 · ONNX · GPL-3.0</span>
+      </div>
+      <p>A cinematic music player that runs natively on <b>Android, Windows, Linux and macOS</b> from one codebase — no Electron or web wrapper. Synced lyrics, on-device Automix, Listen Together rooms, native SMTC/MPRIS integration, and signed release builds for every desktop target.</p>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <strong><a href="https://github.com/Dev9269/eduos" target="_blank" rel="noopener">EduOS</a></strong>
+        <span>Python · PyQt6 · FastAPI · FreeBSD</span>
+      </div>
+      <p>An operating system for learning: secure examinations, isolated cybersecurity labs, campus administration and developer tooling in one environment.</p>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <strong><a href="https://github.com/Dev9269/darkforce" target="_blank" rel="noopener">darkforce</a></strong>
+        <span>Python · FastAPI · React 19 · Cytoscape.js · SQLite · Tor</span>
+      </div>
+      <p>Dark-web threat intelligence platform. Collects OSINT across Tor and clearnet, resolves actors into entities, and renders an interactive relationship graph that dims filtered nodes instead of reflowing the layout.</p>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <strong><a href="https://github.com/Dev9269/crpf-sentinel" target="_blank" rel="noopener">CyberRakshak</a></strong>
+        <span>Python · FastAPI · Next.js 15 · SQLAlchemy · SSE</span>
+      </div>
+      <p>SIEM built for CRPF units (Smart India Hackathon 2026). Windows Event Log collection, correlation rules, MITRE ATT&amp;CK detection, and a live SOC dashboard over server-sent events.</p>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <strong><a href="https://github.com/Dev9269/ssh-honeypot" target="_blank" rel="noopener">ssh-honeypot</a></strong>
+        <span>Python · Paramiko · Ollama · Docker</span>
+      </div>
+      <p>AI-driven SSH deception: captures attacker commands, geolocates sessions, scores threat level and maps behaviour to MITRE ATT&amp;CK.</p>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <strong><a href="https://github.com/Dev9269/zero-trust-lab" target="_blank" rel="noopener">zero-trust-lab</a></strong>
+        <span>Docker · OPA · Authentik · WireGuard · nginx</span>
+      </div>
+      <p>CISA ZTMM 2.0 lab spanning four VMs: nginx, oauth2-proxy, OPA policy enforcement and an authorization bridge, with WireGuard between hosts.</p>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <strong><a href="https://github.com/Dev9269/malware-detector" target="_blank" rel="noopener">malware-detector</a></strong>
+        <span>Python · FastAPI · scikit-learn · YARA</span>
+      </div>
+      <p>PE malware classifier combining YARA rules with a Random Forest over EMBER 2381 features, with SHAP explanations for each verdict.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt>
+      <dd class="chips"><span class="chip">Kotlin</span><span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">Go</span><span class="chip">Bash</span></dd>
+      <dt>Security</dt>
+      <dd class="chips"><span class="chip">MITRE ATT&amp;CK</span><span class="chip">SIEM</span><span class="chip">Threat intel</span><span class="chip">Zero trust</span><span class="chip">YARA</span><span class="chip">Malware analysis</span></dd>
+      <dt>Engineering</dt>
+      <dd class="chips"><span class="chip">Compose Multiplatform</span><span class="chip">FastAPI</span><span class="chip">React / Next.js</span><span class="chip">Docker</span><span class="chip">Linux</span><span class="chip">CI/CD</span></dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Elsewhere</h2>
+    <p class="lede" style="margin-bottom:6px">
+      <a href="https://dev9269.github.io/portfolio/" target="_blank" rel="noopener">Portfolio</a> ·
+      <a href="https://dev9269.github.io/duskwave/" target="_blank" rel="noopener">Duskwave</a> ·
+      <a href="https://github.com/Dev9269" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/jainam-h-maru" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://www.instagram.com/jainammaru_/" target="_blank" rel="noopener">Instagram</a>
+    </p>
+    <p class="note">Need this as a PDF? Open this page and print to PDF (Ctrl/Cmd + P) — the print layout is enabled. Or email me and I’ll send one.</p>
+  </section>
+
+  <footer>
+    <span>© 2026 Jainam H. Maru</span>
+    <span>Updated December 2026</span>
+  </footer>
+
+</div>
+</body>
+</html>

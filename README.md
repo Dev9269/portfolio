@@ -64,6 +64,7 @@ The site features a live **"now playing" vinyl card** (powered by Last.fm), a **
 ```
 Jainam-portfolio/
 ├── index.html          # Entry point
+├── resume.html         # Standalone résumé (dark theme, print-to-PDF layout)
 ├── assets/             # Compiled React bundle (index-vCZ8uuPF.js), CSS, images
 ├── img/                # avatar.png (personal photo) + other images
 ├── server.mjs          # Node backend: static + /api/contact + /now-playing
@@ -203,7 +204,7 @@ node swap.js assets/index-vCZ8uuPF.js pairs1.js   # ... etc (pairs1–13)
 - GitHub: [@Dev9269](https://github.com/Dev9269)
 - LinkedIn: [jainam-h-maru](https://www.linkedin.com/in/jainam-h-maru)
 - Instagram: [@jainammaru_](https://www.instagram.com/jainammaru_)
-- Resume: https://dev9269.github.io/portfolio/
+- Resume: https://dev9269.github.io/portfolio/resume.html
 - Gym project: https://dev9269.github.io/
 
 ---
