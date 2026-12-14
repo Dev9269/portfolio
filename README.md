@@ -47,6 +47,7 @@ The site features a live **"now playing" vinyl card** (powered by Last.fm), a **
 
 | Project | What it does | Stack |
 |---------|-------------|-------|
+| 🎧 [**Duskwave**](https://github.com/Dev9269/duskwave) · **[download](https://dev9269.github.io/duskwave/)** | Cinematic music player that runs natively on Android, Windows, Linux and macOS from one Kotlin/Compose Multiplatform codebase — synced lyrics, on-device Automix, Listen Together rooms | Kotlin · Compose Multiplatform · Media3 · ONNX · GPL-3.0 |
 | 🕵️ [**darkforce**](https://github.com/Dev9269/darkforce) · **[live](https://darkforce-production.up.railway.app)** | Dark-web threat intelligence platform — OSINT collection across Tor & clearnet, actor entity resolution, and an interactive relationship graph that dims filtered nodes instead of reflowing the layout | Python · FastAPI · React 19 · Cytoscape.js · SQLite · Tor |
 | 🛡️ [**CyberRakshak**](https://github.com/Dev9269/crpf-sentinel) | SIEM for CRPF units (SIH 2026) — Windows Event Log collection, correlation + MITRE ATT&CK detection, live SOC dashboard | Python · FastAPI · Next.js 15 · SQLAlchemy · SSE |
 | 🎓 [**eduos**](https://github.com/Dev9269/eduos) | Unified OS for learning, secure examinations, cybersecurity training & campus admin | Python · PyQt6 · FastAPI · FreeBSD |
